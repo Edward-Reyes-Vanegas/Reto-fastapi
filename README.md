@@ -157,39 +157,39 @@ Documentación automática:
 
   1.**Crear producto**:
 
-    ![Diapositiva1](./imagenes/Diapositiva1.png)
-    ![Diapositiva2](./imagenes/Diapositiva2.png)
-    ![Diapositiva3](./imagenes/Diapositiva3.png)
-    ![Diapositiva4](./imagenes/Diapositiva4.png)
-    ![Diapositiva5](./imagenes/Diapositiva5.png)
-    ![Diapositiva6](./imagenes/Diapositiva6.png)
-    ![Diapositiva7](./imagenes/Diapositiva7.png)
-    ![Diapositiva8](./imagenes/Diapositiva8.png)
-    ![Diapositiva9](./imagenes/Diapositiva9.png)
+    ![Diapositiva1](./imagenes/Diapositiva1.PNG)
+    ![Diapositiva2](./imagenes/Diapositiva2.PNG)
+    ![Diapositiva3](./imagenes/Diapositiva3.PNG)
+    ![Diapositiva4](./imagenes/Diapositiva4.PNG)
+    ![Diapositiva5](./imagenes/Diapositiva5.PNG)
+    ![Diapositiva6](./imagenes/Diapositiva6.PNG)
+    ![Diapositiva7](./imagenes/Diapositiva7.PNG)
+    ![Diapositiva8](./imagenes/Diapositiva8.PNG)
+    ![Diapositiva9](./imagenes/Diapositiva9.PNG)
 
   2.**Lista Productos**:
 
-    ![Diapositiva10](./imagenes/Diapositiva10.png)
-    ![Diapositiva11](./imagenes/Diapositiva11.png)
-    ![Diapositiva12](./imagenes/Diapositiva12.png)
-    ![Diapositiva20](./imagenes/Diapositiva20.png)
+    ![Diapositiva10](./imagenes/Diapositiva10.PNG)
+    ![Diapositiva11](./imagenes/Diapositiva11.PNG)
+    ![Diapositiva12](./imagenes/Diapositiva12.PNG)
+    ![Diapositiva20](./imagenes/Diapositiva20.PNG)
 
   3.**Buscar producto por id**:
 
-    ![Diapositiva13](./imagenes/Diapositiva13.png)
-    ![Diapositiva21](./imagenes/Diapositiva21.png)
+    ![Diapositiva13](./imagenes/Diapositiva13.PNG)
+    ![Diapositiva21](./imagenes/Diapositiva21.PNG)
 
   4.**Actualizar producto**:
 
-    ![Diapositiva14](./imagenes/Diapositiva14.png)
-    ![Diapositiva15](./imagenes/Diapositiva15.png)
-    ![Diapositiva16](./imagenes/Diapositiva16.png)
-    ![Diapositiva17](./imagenes/Diapositiva17.png)
+    ![Diapositiva14](./imagenes/Diapositiva14.PNG)
+    ![Diapositiva15](./imagenes/Diapositiva15.PNG)
+    ![Diapositiva16](./imagenes/Diapositiva16.PNG)
+    ![Diapositiva17](./imagenes/Diapositiva17.PNG)
 
   5.**Desactivar producto**:
 
-    ![Diapositiva18](./imagenes/Diapositiva18.png)
-    ![Diapositiva19](./imagenes/Diapositiva19.png)
+    ![Diapositiva18](./imagenes/Diapositiva18.PNG)
+    ![Diapositiva19](./imagenes/Diapositiva19.PNG)
 
 ## 📂 Estructura del Proyecto
 
